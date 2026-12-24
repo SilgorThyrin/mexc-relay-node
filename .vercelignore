@@ -1,0 +1,8 @@
+*.py
+*.pyc
+requirements.txt
+pyproject.toml
+Pipfile
+Pipfile.lock
+setup.py
+__pycache__/
